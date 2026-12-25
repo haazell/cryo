@@ -62,7 +62,7 @@ UI settings, or Roblox settings may cause strategies to fail.
 
 ### Download
 
-1. Download the latest Cryo release from the [Releases](https://github.com/baguettege/cryo/releases) page.
+1. Download the latest Cryo release from the [Releases](https://github.com/haazell/cryo/releases) page.
 2. Extract the `.zip` file to a location of your choice.
 3. Open `config.json` and configure your settings.
 4. Run `cryo.exe`.
